@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday My Love</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      background: linear-gradient(to bottom right, #fffaf0, #fdf5e6);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      overflow: hidden;
+      text-align: center;
+      color: #5a4a42;
+    }
+    .photo {
+      width: 250px;
+      height: 250px;
+      border-radius: 50%;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+      margin-bottom: 20px;
+    }
+    .photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    h1 {
+      font-size: 2.5rem;
+      color: #c0a060;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 1.1rem;
+      width: 80%;
+      max-width: 600px;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+    button {
+      background: #c0a060;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 25px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    button:hover {
+      background: #a78945;
+    }
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .fade-in {
+      animation: fadeInUp 1.5s ease forwards;
+    }
+  </style>
+</head>
+<body>
+  <div class="photo fade-in">
+    <img src="WhatsApp Image 2025-10-31 at 03.50.52.jpeg" alt="us" />
+  </div>
+  <h1 class="fade-in">Happy Birthday, My Love 💛</h1>
+  <p class="fade-in">Every day with you feels like a blessing. On your special day, I just want to remind you how much you mean to me. You are my peace, my joy, and my forever. May this year bring you endless happiness and love.</p>
+  <button id="playBtn">Play Our Song 🎵</button>
+
+  <audio id="music" src="akad.mp3"></audio>
+
+  <script>
+    const playBtn = document.getElementById('playBtn');
+    const music = document.getElementById('music');
+
+    playBtn.addEventListener('click', () => {
+      if (music.paused) {
+        music.play();
+        playBtn.innerText = 'Pause Music ⏸️';
+      } else {
+        music.pause();
+        playBtn.innerText = 'Play Our Song 🎵';
+      }
+    });
+  </script>
+</body>
+</html>
